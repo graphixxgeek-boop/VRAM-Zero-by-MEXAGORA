@@ -44,7 +44,7 @@ VRAM Zero affiche ce qui occupe la mémoire de votre GPU, distingue les outils d
 
 **Prérequis :** Windows 10 ou 11 (64 bits), une carte NVIDIA avec son pilote installé (fournit `nvidia-smi`).
 
-> **winget :** un paquet a été soumis ([pull request](https://github.com/microsoft/winget-pkgs/pull/458325)). Une fois accepté, il s'installera avec `winget install MEXAGORA.VRAMZero`.
+> **winget :** VRAM Zero est disponible dans winget. Installez-le avec `winget install MEXAGORA.VRAMZero`.
 
 Une question ? Les [questions fréquentes](docs/QUESTIONS_FREQUENTES.md) répondent simplement aux interrogations courantes.
 

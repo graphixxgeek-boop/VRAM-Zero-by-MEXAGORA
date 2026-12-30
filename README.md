@@ -44,7 +44,7 @@ VRAM Zero shows what uses your GPU memory, tells local AI tools apart from every
 
 **Requirements:** Windows 10 or 11 (64-bit), an NVIDIA GPU with its driver installed (provides `nvidia-smi`).
 
-> **winget:** a package has been submitted ([pull request](https://github.com/microsoft/winget-pkgs/pull/458325)). Once accepted it will be installable with `winget install MEXAGORA.VRAMZero`.
+> **winget:** VRAM Zero is available in winget. Install it with `winget install MEXAGORA.VRAMZero`.
 
 New to VRAM Zero? The [frequently asked questions](docs/QUESTIONS_FREQUENTES.md) (in French) answer the usual questions in plain words.
 
